@@ -22,6 +22,8 @@ Next.js ed `eslint-config-next` sono fissati alla versione `16.4.6`, che include
 
 Per gli strumenti di sviluppo che richiedono `minimatch` 10, pnpm usa il ramo 11 a partire dalla versione `11.0.9`. Il lockfile registra la versione installata e consente di riprodurre le verifiche. La versione `11.0.9` include le correzioni di [GHSA-cf2h-pxjq-68xw](https://github.com/advisories/GHSA-cf2h-pxjq-68xw) e [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4).
 
+Gli strumenti di sviluppo usano `cross-spawn` `7.1.0`, che include la correzione per [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) su Windows.
+
 ---
 
 <a id="english"></a>
@@ -41,3 +43,5 @@ The project exports a static site: it uses no profiling cookies, advertising or 
 Next.js and `eslint-config-next` are pinned to `16.4.6`, which includes the [16.4.5 security fixes](https://github.com/vercel/next.js/releases/tag/v16.4.5). The site serves static files on GitHub Pages. Each CI verification audits production dependencies at high severity and above, and development dependencies at moderate severity and above.
 
 For development tooling that requests `minimatch` 10, pnpm uses the 11.x series starting at `11.0.9`. The lockfile records the installed version for reproducible checks. Version `11.0.9` includes the fixes for [GHSA-cf2h-pxjq-68xw](https://github.com/advisories/GHSA-cf2h-pxjq-68xw) and [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4).
+
+Development tooling resolves `cross-spawn` `7.1.0`, which includes the Windows fix for [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m).
