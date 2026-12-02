@@ -104,6 +104,8 @@ export function compareRefresh(beforeManifest, beforeDashboard, afterManifest, a
     const before = oldIndicators.get(id);
     const after = newIndicators.get(id);
     if (same(before, after)) continue;
+    const previousDefault = before?.newerEstimate ?? before?.latest;
+    const currentDefault = after?.newerEstimate ?? after?.latest;
     indicators.push({
       id,
       change: !before ? "added" : !after ? "removed" : "updated",
@@ -113,7 +115,9 @@ export function compareRefresh(beforeManifest, beforeDashboard, afterManifest, a
       sourceFields: fieldsChanged(before?.source, after?.source),
       latestChanged: !same(before?.latest, after?.latest),
       newerEstimateChanged: !same(before?.newerEstimate, after?.newerEstimate),
-      defaultYear: valueChange(before?.latest?.year, after?.latest?.year),
+      latestYear: valueChange(before?.latest?.year, after?.latest?.year),
+      defaultChanged: !same(previousDefault, currentDefault),
+      defaultYear: valueChange(previousDefault?.year, currentDefault?.year),
     });
   }
   const manifestFields = fieldsChanged(beforeManifest, afterManifest, ["datasets"]);
@@ -136,7 +140,7 @@ export function compareRefresh(beforeManifest, beforeDashboard, afterManifest, a
         added: count(indicators, "added"), removed: count(indicators, "removed"), updated: count(indicators, "updated"),
         metadata: indicators.filter((item) => item.metadataFields.length).length,
         sources: indicators.filter((item) => item.sourceFields.length).length,
-        defaults: indicators.filter((item) => item.latestChanged || item.newerEstimateChanged).length,
+        defaults: indicators.filter((item) => item.defaultChanged).length,
       },
       years: {
         added: indicators.reduce((sum, item) => sum + item.years.added.length, 0),
@@ -186,10 +190,13 @@ export function formatRefreshReport(report, { base } = {}) {
   if (report.indicators.length) {
     lines.push("", "### Indicators", "", "| Indicator | Change | New years | Revised years | Removed years | Other changes |", "| --- | --- | --- | --- | --- | --- | --- |");
     for (const item of report.indicators) {
+      const { defaultYear, latestYear } = item;
+      const hasSeparateLatestYear = defaultYear.before !== latestYear.before || defaultYear.after !== latestYear.after;
       const other = [
         ...(item.metadataFields.length ? [`metadata: ${item.metadataFields.join(", ")}`] : []),
         ...(item.sourceFields.length ? [`source: ${item.sourceFields.join(", ")}`] : []),
-        ...(item.latestChanged ? [`default observation (${item.defaultYear.before ?? "none"} → ${item.defaultYear.after ?? "none"})`] : []),
+        ...(item.defaultChanged ? [`default observation (${defaultYear.before ?? "none"} → ${defaultYear.after ?? "none"})`] : []),
+        ...(item.latestChanged && hasSeparateLatestYear ? [`comparison without newer estimate (${latestYear.before ?? "none"} → ${latestYear.after ?? "none"})`] : []),
         ...(item.newerEstimateChanged ? ["newer estimate"] : []),
       ].join(". ") || "none";
       lines.push(`| ${cell(item.id)} | ${item.change} | ${yearsLabel(item.years.added)} | ${yearsLabel(item.years.revised.map((point) => point.year))} | ${yearsLabel(item.years.removed)} | ${cell(other)} |`);

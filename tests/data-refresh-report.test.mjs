@@ -106,11 +106,31 @@ test("default-year policy, estimates and definitions are reported even if series
   after.dashboard.indicators[0].notes.push({ text: "An official definition changed." });
   after.dashboard.methodologyVersion = 2;
   const result = compare(before, after);
-  assert.deepEqual(result.indicators[0].defaultYear, { before: 2025, after: 2024 });
+  assert.deepEqual(result.indicators[0].defaultYear, { before: 2025, after: 2025 });
+  assert.deepEqual(result.indicators[0].latestYear, { before: 2025, after: 2024 });
   assert.equal(result.indicators[0].newerEstimateChanged, true);
   assert.deepEqual(result.indicators[0].metadataFields, ["notes"]);
   assert.deepEqual(result.dashboardFields, ["methodologyVersion"]);
+  assert.equal(result.summary.indicators.defaults, 0);
   assert.equal(result.summary.years.revised, 0);
+  const markdown = formatRefreshReport(result);
+  assert.match(markdown, /comparison without newer estimate \(2025 → 2024\)/);
+  assert.doesNotMatch(markdown, /default observation/);
+});
+
+test("a revised provisional observation is reported as the displayed default", () => {
+  const before = fixture();
+  const indicator = before.dashboard.indicators[0];
+  indicator.latest = structuredClone(indicator.series[0]);
+  indicator.series[1].status = "p";
+  indicator.newerEstimate = structuredClone(indicator.series[1]);
+  const after = structuredClone(before);
+  after.dashboard.indicators[0].series[1].italy = 51;
+  after.dashboard.indicators[0].newerEstimate.italy = 51;
+  const result = compare(before, after);
+  assert.deepEqual(result.indicators[0].defaultYear, { before: 2025, after: 2025 });
+  assert.equal(result.summary.indicators.defaults, 1);
+  assert.match(formatRefreshReport(result), /default observation \(2025 → 2025\)/);
 });
 
 test("object-key order is harmless but malformed duplicate identities fail closed", () => {
