@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T18:37:17.364Z",
+  "generatedAt": "2026-12-22T12:51:28.776Z",
   "methodologyVersion": "1.3.0",
   "comparison": {
     "it": "Quando disponibile, il valore UE è l’aggregato ufficiale Eurostat. Se non esiste un aggregato con lo stesso perimetro, non ne costruiamo uno. La mediana è calcolata ordinando i valori dei Paesi disponibili e prendendo quello centrale; con un numero pari di Paesi è la media dei due valori centrali. Vicino al confronto sono indicati copertura, valori mancanti e contrassegni di qualità.",
@@ -5042,7 +5042,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -10012,7 +10012,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -14986,7 +14986,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -19960,7 +19960,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -24934,7 +24934,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -29908,7 +29908,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -34882,7 +34882,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -39856,7 +39856,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -44830,7 +44830,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -49804,7 +49804,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -54717,7 +54717,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:18.780Z",
+        "accessedAt": "2026-12-22T12:51:29.519Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
         "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
         "bytes": 92323
@@ -59598,7 +59598,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:19.884Z",
+        "accessedAt": "2026-12-22T12:51:30.073Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -64467,7 +64467,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:19.884Z",
+        "accessedAt": "2026-12-22T12:51:30.073Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -69331,7 +69331,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:19.884Z",
+        "accessedAt": "2026-12-22T12:51:30.073Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -74207,7 +74207,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:19.884Z",
+        "accessedAt": "2026-12-22T12:51:30.073Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -79083,7 +79083,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:19.884Z",
+        "accessedAt": "2026-12-22T12:51:30.073Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -83959,7 +83959,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:19.884Z",
+        "accessedAt": "2026-12-22T12:51:30.073Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -88807,7 +88807,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10dd_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10DD_EDPT1",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:20.160Z",
+        "accessedAt": "2026-12-22T12:51:30.223Z",
         "snapshotPath": "data/raw/eurostat/gov_10dd_edpt1.json",
         "sha256": "c0622fd688b49b14faa40a55affaff2f088949471e7cb3f2db67a318e05c8fb4",
         "bytes": 11994
@@ -93807,11 +93807,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjanind?lang=en&sinceTimePeriod=2000&freq=A&indic_de=MEDAGEPOP&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_pop_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_PJANIND",
-        "sourceUpdatedAt": "2026-11-19T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:20.854Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:30.356Z",
         "snapshotPath": "data/raw/eurostat/demo_pjanind.json",
-        "sha256": "32da53d21928b16dbebceb011df399662f92a6f876b00741ea800e6fea6cc2d8",
-        "bytes": 30781
+        "sha256": "c204d44b03a2cb72bdf1f3f8436bcfa38130c024997e5ca48c376096c391e645",
+        "bytes": 30941
       }
     },
     {
@@ -98817,11 +98817,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjanind?lang=en&sinceTimePeriod=2000&freq=A&indic_de=PC_Y65_MAX&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_pop_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_PJANIND",
-        "sourceUpdatedAt": "2026-11-19T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:20.854Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:30.356Z",
         "snapshotPath": "data/raw/eurostat/demo_pjanind.json",
-        "sha256": "32da53d21928b16dbebceb011df399662f92a6f876b00741ea800e6fea6cc2d8",
-        "bytes": 30781
+        "sha256": "c204d44b03a2cb72bdf1f3f8436bcfa38130c024997e5ca48c376096c391e645",
+        "bytes": 30941
       }
     },
     {
@@ -103827,11 +103827,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjanind?lang=en&sinceTimePeriod=2000&freq=A&indic_de=OLDDEP1&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_pop_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_PJANIND",
-        "sourceUpdatedAt": "2026-11-19T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:20.854Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:30.356Z",
         "snapshotPath": "data/raw/eurostat/demo_pjanind.json",
-        "sha256": "32da53d21928b16dbebceb011df399662f92a6f876b00741ea800e6fea6cc2d8",
-        "bytes": 30781
+        "sha256": "c204d44b03a2cb72bdf1f3f8436bcfa38130c024997e5ca48c376096c391e645",
+        "bytes": 30941
       }
     },
     {
@@ -108649,11 +108649,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_find?lang=en&sinceTimePeriod=2000&freq=A&indic_de=TOTFERRT&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_fer_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_FIND",
-        "sourceUpdatedAt": "2026-11-13T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:21.099Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:30.492Z",
         "snapshotPath": "data/raw/eurostat/demo_find.json",
-        "sha256": "15f556a463887e6d20e8b1990cebf7afdee50f2f805258b7ddaef8196964b45e",
-        "bytes": 12092
+        "sha256": "84af72a8062c1b912c856d8053e0e88df940ff17c8918ee25bcd8ed824da864b",
+        "bytes": 12247
       }
     },
     {
@@ -113598,11 +113598,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_mlexpec?lang=en&sinceTimePeriod=2000&freq=A&unit=YR&sex=T&age=Y_LT1&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_mor_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_MLEXPEC",
-        "sourceUpdatedAt": "2026-11-13T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:21.335Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:30.618Z",
         "snapshotPath": "data/raw/eurostat/demo_mlexpec.json",
-        "sha256": "977d37688263e6e6b36b94af0913d0a6cc3a7f48b0d03554a08a743d5d0fdc2c",
-        "bytes": 12357
+        "sha256": "80ab654b4c90bce8537068546c614ee872b89b452a31643766d90eb12b9702dc",
+        "bytes": 12460
       }
     },
     {
@@ -113761,7 +113761,7 @@
           },
           {
             "geo": "MT",
-            "value": 83.6,
+            "value": 83.9,
             "status": null,
             "sourceStatus": null
           },
@@ -116162,7 +116162,7 @@
             },
             {
               "geo": "MT",
-              "value": 77.8,
+              "value": 76.9,
               "status": null,
               "sourceStatus": null
             },
@@ -116349,7 +116349,7 @@
             },
             {
               "geo": "MT",
-              "value": 80.1,
+              "value": 78.8,
               "status": null,
               "sourceStatus": null
             },
@@ -116540,7 +116540,7 @@
             },
             {
               "geo": "MT",
-              "value": 81.3,
+              "value": 80.7,
               "status": null,
               "sourceStatus": null
             },
@@ -116597,7 +116597,7 @@
         {
           "year": 2024,
           "italy": 67.1,
-          "eu": 75.7,
+          "eu": 75.8,
           "median": 78.3,
           "coverage": 27,
           "euMethod": "official_aggregate",
@@ -116731,7 +116731,7 @@
             },
             {
               "geo": "MT",
-              "value": 82.7,
+              "value": 82.1,
               "status": null,
               "sourceStatus": null
             },
@@ -116918,7 +116918,7 @@
             },
             {
               "geo": "MT",
-              "value": 83.6,
+              "value": 83.9,
               "status": null,
               "sourceStatus": null
             },
@@ -116982,10 +116982,10 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?lang=en&sinceTimePeriod=2000&freq=A&indic_em=EMP_LFS&sex=T&age=Y20-64&unit=PC_POP&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/lfsi_esms.htm",
         "doi": "https://doi.org/10.2908/LFSI_EMP_A",
-        "sourceUpdatedAt": "2026-11-06T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:21.570Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:30.739Z",
         "snapshotPath": "data/raw/eurostat/lfsi_emp_a.json",
-        "sha256": "540927a2e682217de582a1d0b956aa81ad810070653afb2f367b1504325ebe8c",
+        "sha256": "a49bd575df6e61ed5d9cf10cb781ed669fbf8dcc2784af97d3484f283d67fc48",
         "bytes": 10249
       }
     },
@@ -117145,7 +117145,7 @@
           },
           {
             "geo": "MT",
-            "value": 3.1,
+            "value": 2.9,
             "status": null,
             "sourceStatus": null
           },
@@ -119546,7 +119546,7 @@
             },
             {
               "geo": "MT",
-              "value": 3.8,
+              "value": 4,
               "status": null,
               "sourceStatus": null
             },
@@ -119924,7 +119924,7 @@
             },
             {
               "geo": "MT",
-              "value": 3.5,
+              "value": 3.3,
               "status": null,
               "sourceStatus": null
             },
@@ -120115,7 +120115,7 @@
             },
             {
               "geo": "MT",
-              "value": 3.2,
+              "value": 3.1,
               "status": null,
               "sourceStatus": null
             },
@@ -120302,7 +120302,7 @@
             },
             {
               "geo": "MT",
-              "value": 3.1,
+              "value": 2.9,
               "status": null,
               "sourceStatus": null
             },
@@ -120366,11 +120366,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?lang=en&sinceTimePeriod=2000&freq=A&age=Y15-74&unit=PC_ACT&sex=T&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/lfsi_esms.htm",
         "doi": "https://doi.org/10.2908/UNE_RT_A",
-        "sourceUpdatedAt": "2026-11-06T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:21.807Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:30.869Z",
         "snapshotPath": "data/raw/eurostat/une_rt_a.json",
-        "sha256": "28e26035b5ad9d5ecf11a5fc1ec3455c6ae130e73621c67408f3404160d86574",
-        "bytes": 15545
+        "sha256": "5059951492eca989b93168c036e788c232f9dbd8942f32ca1446dedcc04cbe43",
+        "bytes": 15548
       }
     },
     {
@@ -120529,7 +120529,7 @@
           },
           {
             "geo": "MT",
-            "value": 9.6,
+            "value": 10.7,
             "status": null,
             "sourceStatus": null
           },
@@ -122930,7 +122930,7 @@
             },
             {
               "geo": "MT",
-              "value": 9.9,
+              "value": 10.9,
               "status": null,
               "sourceStatus": null
             },
@@ -123117,7 +123117,7 @@
             },
             {
               "geo": "MT",
-              "value": 9,
+              "value": 8.3,
               "status": null,
               "sourceStatus": null
             },
@@ -123308,7 +123308,7 @@
             },
             {
               "geo": "MT",
-              "value": 9.2,
+              "value": 9.6,
               "status": null,
               "sourceStatus": null
             },
@@ -123499,7 +123499,7 @@
             },
             {
               "geo": "MT",
-              "value": 9.2,
+              "value": 11,
               "status": null,
               "sourceStatus": null
             },
@@ -123686,7 +123686,7 @@
             },
             {
               "geo": "MT",
-              "value": 9.6,
+              "value": 10.7,
               "status": null,
               "sourceStatus": null
             },
@@ -123750,11 +123750,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?lang=en&sinceTimePeriod=2000&freq=A&age=Y15-24&unit=PC_ACT&sex=T&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/lfsi_esms.htm",
         "doi": "https://doi.org/10.2908/UNE_RT_A",
-        "sourceUpdatedAt": "2026-11-06T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:21.807Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:30.869Z",
         "snapshotPath": "data/raw/eurostat/une_rt_a.json",
-        "sha256": "28e26035b5ad9d5ecf11a5fc1ec3455c6ae130e73621c67408f3404160d86574",
-        "bytes": 15545
+        "sha256": "5059951492eca989b93168c036e788c232f9dbd8942f32ca1446dedcc04cbe43",
+        "bytes": 15548
       }
     },
     {
@@ -123781,10 +123781,10 @@
       "notes": [],
       "startYear": 2000,
       "latest": {
-        "year": 2024,
-        "italy": 97.6,
+        "year": 2025,
+        "italy": 96,
         "eu": 100,
-        "median": 90.8,
+        "median": 92.3,
         "coverage": 27,
         "euMethod": "official_aggregate",
         "status": null,
@@ -123793,213 +123793,6 @@
         "euSourceStatus": null,
         "countryStatuses": [
           {
-            "geo": "CY",
-            "status": "p"
-          },
-          {
-            "geo": "FR",
-            "status": "p"
-          },
-          {
-            "geo": "DE",
-            "status": "p"
-          },
-          {
-            "geo": "EL",
-            "status": "p"
-          },
-          {
-            "geo": "LU",
-            "status": "p"
-          },
-          {
-            "geo": "NL",
-            "status": "p"
-          },
-          {
-            "geo": "ES",
-            "status": "p"
-          }
-        ],
-        "missingCountries": [],
-        "countries": [
-          {
-            "geo": "AT",
-            "value": 119.7,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "BE",
-            "value": 115.8,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "BG",
-            "value": 65.8,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "HR",
-            "value": 78.5,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "CY",
-            "value": 102.5,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "CZ",
-            "value": 90.2,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "DK",
-            "value": 128.8,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "EE",
-            "value": 78.6,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "FI",
-            "value": 101.7,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "FR",
-            "value": 97.8,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "DE",
-            "value": 117,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "EL",
-            "value": 69.4,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "HU",
-            "value": 75.8,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "IE",
-            "value": 219.8,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "IT",
-            "value": 97.6,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "LV",
-            "value": 69.1,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "LT",
-            "value": 87.8,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "LU",
-            "value": 246.3,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "MT",
-            "value": 109,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "NL",
-            "value": 132.2,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "PL",
-            "value": 78.3,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "PT",
-            "value": 82.3,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "RO",
-            "value": 76.9,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "SK",
-            "value": 75.2,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "SI",
-            "value": 89.9,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "ES",
-            "value": 90.8,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "SE",
-            "value": 111.4,
-            "status": null,
-            "sourceStatus": null
-          }
-        ]
-      },
-      "newerEstimate": {
-        "year": 2025,
-        "italy": 95.9,
-        "eu": 100,
-        "median": 92.3,
-        "coverage": 27,
-        "euMethod": "official_aggregate",
-        "status": "p",
-        "sourceStatus": "p",
-        "euStatus": null,
-        "euSourceStatus": null,
-        "countryStatuses": [
-          {
             "geo": "BE",
             "status": "p"
           },
@@ -124028,10 +123821,6 @@
             "status": "p"
           },
           {
-            "geo": "IT",
-            "status": "p"
-          },
-          {
             "geo": "LU",
             "status": "p"
           },
@@ -124056,7 +123845,7 @@
         "countries": [
           {
             "geo": "AT",
-            "value": 118.3,
+            "value": 118.2,
             "status": null,
             "sourceStatus": null
           },
@@ -124104,7 +123893,7 @@
           },
           {
             "geo": "FI",
-            "value": 100.7,
+            "value": 101.7,
             "status": null,
             "sourceStatus": null
           },
@@ -124140,9 +123929,9 @@
           },
           {
             "geo": "IT",
-            "value": 95.9,
-            "status": "p",
-            "sourceStatus": "p"
+            "value": 96,
+            "status": null,
+            "sourceStatus": null
           },
           {
             "geo": "LV",
@@ -124164,7 +123953,7 @@
           },
           {
             "geo": "MT",
-            "value": 110,
+            "value": 110.1,
             "status": null,
             "sourceStatus": null
           },
@@ -124212,12 +124001,13 @@
           },
           {
             "geo": "SE",
-            "value": 110.9,
+            "value": 111.1,
             "status": null,
             "sourceStatus": null
           }
         ]
       },
+      "newerEstimate": null,
       "series": [
         {
           "year": 2000,
@@ -128547,7 +128337,7 @@
             },
             {
               "geo": "FI",
-              "value": 103.1,
+              "value": 103.7,
               "status": null,
               "sourceStatus": null
             },
@@ -128607,7 +128397,7 @@
             },
             {
               "geo": "MT",
-              "value": 108.7,
+              "value": 108.8,
               "status": null,
               "sourceStatus": null
             },
@@ -128754,7 +128544,7 @@
             },
             {
               "geo": "FI",
-              "value": 101.7,
+              "value": 102.6,
               "status": null,
               "sourceStatus": null
             },
@@ -128814,7 +128604,7 @@
             },
             {
               "geo": "MT",
-              "value": 109,
+              "value": 109.1,
               "status": null,
               "sourceStatus": null
             },
@@ -128870,13 +128660,13 @@
         },
         {
           "year": 2025,
-          "italy": 95.9,
+          "italy": 96,
           "eu": 100,
           "median": 92.3,
           "coverage": 27,
           "euMethod": "official_aggregate",
-          "status": "p",
-          "sourceStatus": "p",
+          "status": null,
+          "sourceStatus": null,
           "euStatus": null,
           "euSourceStatus": null,
           "countryStatuses": [
@@ -128909,10 +128699,6 @@
               "status": "p"
             },
             {
-              "geo": "IT",
-              "status": "p"
-            },
-            {
               "geo": "LU",
               "status": "p"
             },
@@ -128937,7 +128723,7 @@
           "countries": [
             {
               "geo": "AT",
-              "value": 118.3,
+              "value": 118.2,
               "status": null,
               "sourceStatus": null
             },
@@ -128985,7 +128771,7 @@
             },
             {
               "geo": "FI",
-              "value": 100.7,
+              "value": 101.7,
               "status": null,
               "sourceStatus": null
             },
@@ -129021,9 +128807,9 @@
             },
             {
               "geo": "IT",
-              "value": 95.9,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 96,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "LV",
@@ -129045,7 +128831,7 @@
             },
             {
               "geo": "MT",
-              "value": 110,
+              "value": 110.1,
               "status": null,
               "sourceStatus": null
             },
@@ -129093,7 +128879,7 @@
             },
             {
               "geo": "SE",
-              "value": 110.9,
+              "value": 111.1,
               "status": null,
               "sourceStatus": null
             }
@@ -129109,11 +128895,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&sinceTimePeriod=2000&freq=A&unit=PC_EU27_2020_HAB_MPPS_CP&na_item=B1GQ&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_gdp_esms.htm",
         "doi": "https://doi.org/10.2908/NAMA_10_PC",
-        "sourceUpdatedAt": "2026-11-11T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:22.062Z",
+        "sourceUpdatedAt": "2026-12-18T11:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:31.298Z",
         "snapshotPath": "data/raw/eurostat/nama_10_pc.json",
-        "sha256": "fa4962af4d3e7634cfbe136e3a27afd0c05b0d5ec6dc67bcd036f216be529d16",
-        "bytes": 21293
+        "sha256": "8d32581a375d091dbbf7aaeedf55e4e942b87df9aa890d66d5f61347440b798f",
+        "bytes": 21272
       }
     },
     {
@@ -129140,10 +128926,10 @@
       "notes": [],
       "startYear": 2000,
       "latest": {
-        "year": 2024,
-        "italy": 1.1,
-        "eu": 1.1,
-        "median": 1.6,
+        "year": 2025,
+        "italy": 0.7,
+        "eu": 1.2,
+        "median": 1.3,
         "coverage": 27,
         "euMethod": "official_aggregate",
         "status": null,
@@ -129152,213 +128938,6 @@
         "euSourceStatus": null,
         "countryStatuses": [
           {
-            "geo": "CY",
-            "status": "p"
-          },
-          {
-            "geo": "FR",
-            "status": "p"
-          },
-          {
-            "geo": "DE",
-            "status": "p"
-          },
-          {
-            "geo": "EL",
-            "status": "p"
-          },
-          {
-            "geo": "LU",
-            "status": "p"
-          },
-          {
-            "geo": "NL",
-            "status": "p"
-          },
-          {
-            "geo": "ES",
-            "status": "p"
-          }
-        ],
-        "missingCountries": [],
-        "countries": [
-          {
-            "geo": "AT",
-            "value": -0.8,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "BE",
-            "value": 0.3,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "BG",
-            "value": 3.4,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "HR",
-            "value": 3.6,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "CY",
-            "value": 4.8,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "CZ",
-            "value": 1.2,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "DK",
-            "value": 3.4,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "EE",
-            "value": -0.5,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "FI",
-            "value": 0.2,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "FR",
-            "value": 1.2,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "DE",
-            "value": -0.3,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "EL",
-            "value": 2.3,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "HU",
-            "value": 1,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "IE",
-            "value": 1.9,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "IT",
-            "value": 1.1,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "LV",
-            "value": 1.5,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "LT",
-            "value": 2.4,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "LU",
-            "value": 0.5,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "MT",
-            "value": 2.4,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "NL",
-            "value": 0.4,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "PL",
-            "value": 3.5,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "PT",
-            "value": 1.6,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "RO",
-            "value": 1.1,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "SK",
-            "value": 2.6,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "SI",
-            "value": 1.7,
-            "status": null,
-            "sourceStatus": null
-          },
-          {
-            "geo": "ES",
-            "value": 2.6,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "SE",
-            "value": 1.7,
-            "status": null,
-            "sourceStatus": null
-          }
-        ]
-      },
-      "newerEstimate": {
-        "year": 2025,
-        "italy": 0.6,
-        "eu": 1.2,
-        "median": 1.3,
-        "coverage": 27,
-        "euMethod": "official_aggregate",
-        "status": "p",
-        "sourceStatus": "p",
-        "euStatus": null,
-        "euSourceStatus": null,
-        "countryStatuses": [
-          {
             "geo": "BE",
             "status": "p"
           },
@@ -129384,10 +128963,6 @@
           },
           {
             "geo": "HU",
-            "status": "p"
-          },
-          {
-            "geo": "IT",
             "status": "p"
           },
           {
@@ -129421,7 +128996,7 @@
           },
           {
             "geo": "BE",
-            "value": 0.5,
+            "value": 0.4,
             "status": "p",
             "sourceStatus": "p"
           },
@@ -129463,7 +129038,7 @@
           },
           {
             "geo": "FI",
-            "value": 0.3,
+            "value": 0.2,
             "status": null,
             "sourceStatus": null
           },
@@ -129499,9 +129074,9 @@
           },
           {
             "geo": "IT",
-            "value": 0.6,
-            "status": "p",
-            "sourceStatus": "p"
+            "value": 0.7,
+            "status": null,
+            "sourceStatus": null
           },
           {
             "geo": "LV",
@@ -129523,7 +129098,7 @@
           },
           {
             "geo": "MT",
-            "value": 2.4,
+            "value": 2.5,
             "status": null,
             "sourceStatus": null
           },
@@ -129571,12 +129146,13 @@
           },
           {
             "geo": "SE",
-            "value": 1,
+            "value": 1.2,
             "status": null,
             "sourceStatus": null
           }
         ]
       },
+      "newerEstimate": null,
       "series": [
         {
           "year": 2000,
@@ -133858,7 +133434,7 @@
             },
             {
               "geo": "MT",
-              "value": 2.9,
+              "value": 3,
               "status": null,
               "sourceStatus": null
             },
@@ -134121,13 +133697,13 @@
         },
         {
           "year": 2025,
-          "italy": 0.6,
+          "italy": 0.7,
           "eu": 1.2,
           "median": 1.3,
           "coverage": 27,
           "euMethod": "official_aggregate",
-          "status": "p",
-          "sourceStatus": "p",
+          "status": null,
+          "sourceStatus": null,
           "euStatus": null,
           "euSourceStatus": null,
           "countryStatuses": [
@@ -134157,10 +133733,6 @@
             },
             {
               "geo": "HU",
-              "status": "p"
-            },
-            {
-              "geo": "IT",
               "status": "p"
             },
             {
@@ -134194,7 +133766,7 @@
             },
             {
               "geo": "BE",
-              "value": 0.5,
+              "value": 0.4,
               "status": "p",
               "sourceStatus": "p"
             },
@@ -134236,7 +133808,7 @@
             },
             {
               "geo": "FI",
-              "value": 0.3,
+              "value": 0.2,
               "status": null,
               "sourceStatus": null
             },
@@ -134272,9 +133844,9 @@
             },
             {
               "geo": "IT",
-              "value": 0.6,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 0.7,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "LV",
@@ -134296,7 +133868,7 @@
             },
             {
               "geo": "MT",
-              "value": 2.4,
+              "value": 2.5,
               "status": null,
               "sourceStatus": null
             },
@@ -134344,7 +133916,7 @@
             },
             {
               "geo": "SE",
-              "value": 1,
+              "value": 1.2,
               "status": null,
               "sourceStatus": null
             }
@@ -134360,11 +133932,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&sinceTimePeriod=2000&freq=A&unit=CLV_PCH_PRE_HAB&na_item=B1GQ&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_gdp_esms.htm",
         "doi": "https://doi.org/10.2908/NAMA_10_PC",
-        "sourceUpdatedAt": "2026-11-11T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:22.062Z",
+        "sourceUpdatedAt": "2026-12-18T11:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:31.298Z",
         "snapshotPath": "data/raw/eurostat/nama_10_pc.json",
-        "sha256": "fa4962af4d3e7634cfbe136e3a27afd0c05b0d5ec6dc67bcd036f216be529d16",
-        "bytes": 21293
+        "sha256": "8d32581a375d091dbbf7aaeedf55e4e942b87df9aa890d66d5f61347440b798f",
+        "bytes": 21272
       }
     },
     {
@@ -136717,7 +136289,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm",
         "doi": "https://doi.org/10.2908/TEC00118",
         "sourceUpdatedAt": "2026-09-17T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:22.353Z",
+        "accessedAt": "2026-12-22T12:51:31.431Z",
         "snapshotPath": "data/raw/eurostat/tec00118.json",
         "sha256": "08925d78799c3a09a13d22ffe5820f7ad78c101b75dc332adf06e6e66c27d7d9",
         "bytes": 8592
@@ -139012,10 +138584,10 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_peps01n?lang=en&sinceTimePeriod=2000&freq=A&unit=PC&age=TOTAL&sex=T&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/ilc_sieusilc.htm",
         "doi": "https://doi.org/10.2908/ILC_PEPS01N",
-        "sourceUpdatedAt": "2026-10-20T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:22.584Z",
+        "sourceUpdatedAt": "2026-12-08T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:31.560Z",
         "snapshotPath": "data/raw/eurostat/ilc_peps01n.json",
-        "sha256": "fdc3a05a09e4c5d8e3aeab1ee00d0eb262baff6b4c1f16aa3a2d0f7857c9dedc",
+        "sha256": "f7fab3508a578ffe7f107568a35a760bb1afa7005431e3d51aa9acd5931f5b07",
         "bytes": 7662
       }
     },
@@ -139067,7 +138639,7 @@
         "countries": [
           {
             "geo": "AT",
-            "value": 15.38,
+            "value": 15.37,
             "status": null,
             "sourceStatus": null
           },
@@ -143437,7 +143009,7 @@
           "countries": [
             {
               "geo": "AT",
-              "value": 14.18,
+              "value": 14.19,
               "status": null,
               "sourceStatus": null
             },
@@ -143807,7 +143379,7 @@
           "countries": [
             {
               "geo": "AT",
-              "value": 15.38,
+              "value": 15.37,
               "status": null,
               "sourceStatus": null
             },
@@ -143979,10 +143551,10 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/spr_exp_pens?lang=en&sinceTimePeriod=2000&freq=A&spdepb=TOTAL&spdepm=TOTAL&unit=PC_GDP&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/spr_esms.htm",
         "doi": "https://doi.org/10.2908/SPR_EXP_PENS",
-        "sourceUpdatedAt": "2026-10-26T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:23.301Z",
+        "sourceUpdatedAt": "2026-12-15T11:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:31.696Z",
         "snapshotPath": "data/raw/eurostat/spr_exp_pens.json",
-        "sha256": "db7652d1bfb485b19303f609cbf6ea5423c29cb80625ee8015bc583af6c5221e",
+        "sha256": "a5f6eb7d923724fce5cd496ffe12caed595682571d997e5693a2de1b224cdf5a",
         "bytes": 13742
       }
     },
@@ -147825,7 +147397,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/hlth_hlye_esms.htm",
         "doi": "https://doi.org/10.2908/HLTH_HLYE",
         "sourceUpdatedAt": "2026-07-17T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:23.561Z",
+        "accessedAt": "2026-12-22T12:51:31.827Z",
         "snapshotPath": "data/raw/eurostat/hlth_hlye.json",
         "sha256": "dc6024d54810183eb2a29a08deff479a3c0aeb6dc9470afbb55e59ef15071126",
         "bytes": 10842
@@ -147978,7 +147550,7 @@
           },
           {
             "geo": "MT",
-            "value": 47.7,
+            "value": 49.5,
             "status": null,
             "sourceStatus": null
           },
@@ -152376,7 +151948,7 @@
             },
             {
               "geo": "MT",
-              "value": 42.9,
+              "value": 43.6,
               "status": "b",
               "sourceStatus": "b"
             },
@@ -152554,7 +152126,7 @@
             },
             {
               "geo": "MT",
-              "value": 42.5,
+              "value": 42.4,
               "status": null,
               "sourceStatus": null
             },
@@ -152683,7 +152255,7 @@
             },
             {
               "geo": "FR",
-              "value": 51.9,
+              "value": 52.1,
               "status": null,
               "sourceStatus": null
             },
@@ -152737,7 +152309,7 @@
             },
             {
               "geo": "MT",
-              "value": 46.2,
+              "value": 46.1,
               "status": null,
               "sourceStatus": null
             },
@@ -152870,7 +152442,7 @@
             },
             {
               "geo": "FR",
-              "value": 53.1,
+              "value": 53.3,
               "status": "b",
               "sourceStatus": "b"
             },
@@ -152924,7 +152496,7 @@
             },
             {
               "geo": "MT",
-              "value": 47.1,
+              "value": 47.5,
               "status": null,
               "sourceStatus": null
             },
@@ -153102,7 +152674,7 @@
             },
             {
               "geo": "MT",
-              "value": 47.7,
+              "value": 49.5,
               "status": null,
               "sourceStatus": null
             },
@@ -153166,10 +152738,10 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/edat_lfse_03?lang=en&sinceTimePeriod=2000&freq=A&sex=T&age=Y25-34&unit=PC&isced11=ED5-8&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/edat1_esms.htm",
         "doi": "https://doi.org/10.2908/EDAT_LFSE_03",
-        "sourceUpdatedAt": "2026-10-30T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:23.800Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:31.952Z",
         "snapshotPath": "data/raw/eurostat/edat_lfse_03.json",
-        "sha256": "9e7c66b290ef0f7c312989fbe1789725346f24236142e126ae8985a82cb2aac1",
+        "sha256": "7ee3483d62e95da304ac4f200fd2bcc4d7d4684735490563e16b6b4f64fb865a",
         "bytes": 13302
       }
     },
@@ -153341,7 +152913,7 @@
           },
           {
             "geo": "MT",
-            "value": 8.6,
+            "value": 9.8,
             "status": null,
             "sourceStatus": null
           },
@@ -157567,7 +157139,7 @@
             },
             {
               "geo": "MT",
-              "value": 10.9,
+              "value": 10.7,
               "status": "b",
               "sourceStatus": "b"
             },
@@ -157766,7 +157338,7 @@
             },
             {
               "geo": "MT",
-              "value": 10.3,
+              "value": 10.5,
               "status": null,
               "sourceStatus": null
             },
@@ -157965,7 +157537,7 @@
             },
             {
               "geo": "MT",
-              "value": 10.2,
+              "value": 11.3,
               "status": null,
               "sourceStatus": null
             },
@@ -158180,7 +157752,7 @@
             },
             {
               "geo": "MT",
-              "value": 9.5,
+              "value": 10.8,
               "status": null,
               "sourceStatus": null
             },
@@ -158379,7 +157951,7 @@
             },
             {
               "geo": "MT",
-              "value": 8.6,
+              "value": 9.8,
               "status": null,
               "sourceStatus": null
             },
@@ -158443,11 +158015,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/edat_lfse_14?lang=en&sinceTimePeriod=2000&freq=A&sex=T&wstatus=POP&age=Y18-24&unit=PC&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/edat1_esms.htm",
         "doi": "https://doi.org/10.2908/EDAT_LFSE_14",
-        "sourceUpdatedAt": "2026-10-30T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:24.038Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:32.078Z",
         "snapshotPath": "data/raw/eurostat/edat_lfse_14.json",
-        "sha256": "176f3ec0de7bfc2bee45d4c29bd80b809a9252bf59bdc73c0850ffa40bd1baab",
-        "bytes": 13615
+        "sha256": "396c6ebd1a2566c2afee6f1d7a0575cf3e5be9f260999b3f2ee2cf8d5f2c324c",
+        "bytes": 13616
       }
     },
     {
@@ -158602,7 +158174,7 @@
           },
           {
             "geo": "MT",
-            "value": 19.7,
+            "value": 19.6,
             "status": null,
             "sourceStatus": null
           },
@@ -162434,7 +162006,7 @@
         {
           "year": 2021,
           "italy": 9.9,
-          "eu": 10.9,
+          "eu": 10.8,
           "median": 10.2,
           "coverage": 27,
           "euMethod": "official_aggregate",
@@ -162664,7 +162236,7 @@
             },
             {
               "geo": "MT",
-              "value": 13.8,
+              "value": 13.3,
               "status": "b",
               "sourceStatus": "b"
             },
@@ -162851,7 +162423,7 @@
             },
             {
               "geo": "MT",
-              "value": 13,
+              "value": 12.5,
               "status": null,
               "sourceStatus": null
             },
@@ -163034,7 +162606,7 @@
             },
             {
               "geo": "MT",
-              "value": 16.4,
+              "value": 16.5,
               "status": null,
               "sourceStatus": null
             },
@@ -163183,7 +162755,7 @@
             },
             {
               "geo": "FR",
-              "value": 15.1,
+              "value": 15.2,
               "status": "b",
               "sourceStatus": "b"
             },
@@ -163237,7 +162809,7 @@
             },
             {
               "geo": "MT",
-              "value": 18.6,
+              "value": 18.1,
               "status": null,
               "sourceStatus": null
             },
@@ -163420,7 +162992,7 @@
             },
             {
               "geo": "MT",
-              "value": 19.7,
+              "value": 19.6,
               "status": null,
               "sourceStatus": null
             },
@@ -163484,10 +163056,10 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/trng_lfse_01?lang=en&sinceTimePeriod=2000&freq=A&unit=PC&sex=T&age=Y25-64&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/trng_lfs_4w_esms.htm",
         "doi": "https://doi.org/10.2908/TRNG_LFSE_01",
-        "sourceUpdatedAt": "2026-10-30T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:24.282Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:32.203Z",
         "snapshotPath": "data/raw/eurostat/trng_lfse_01.json",
-        "sha256": "7aac943b69ffbce01399ce9220bcf41bf8896ac52cd43fb5c85a40732204e436",
+        "sha256": "121bdc03a558630157ce7913a11debad2d94c161a7d7b40800919fc4e2286651",
         "bytes": 12661
       }
     },
@@ -163651,7 +163223,7 @@
           },
           {
             "geo": "MT",
-            "value": 8.5,
+            "value": 8.1,
             "status": null,
             "sourceStatus": null
           },
@@ -167737,7 +167309,7 @@
             },
             {
               "geo": "MT",
-              "value": 10.5,
+              "value": 11.1,
               "status": "b",
               "sourceStatus": "b"
             },
@@ -167932,7 +167504,7 @@
             },
             {
               "geo": "MT",
-              "value": 7.6,
+              "value": 7.7,
               "status": null,
               "sourceStatus": null
             },
@@ -167989,7 +167561,7 @@
         {
           "year": 2023,
           "italy": 16.1,
-          "eu": 11.3,
+          "eu": 11.2,
           "median": 9.6,
           "coverage": 27,
           "euMethod": "official_aggregate",
@@ -168127,7 +167699,7 @@
             },
             {
               "geo": "MT",
-              "value": 7.6,
+              "value": 7.8,
               "status": null,
               "sourceStatus": null
             },
@@ -168280,7 +167852,7 @@
             },
             {
               "geo": "FR",
-              "value": 12.7,
+              "value": 12.6,
               "status": "bd",
               "sourceStatus": "bd"
             },
@@ -168334,7 +167906,7 @@
             },
             {
               "geo": "MT",
-              "value": 7.2,
+              "value": 7.7,
               "status": null,
               "sourceStatus": null
             },
@@ -168525,7 +168097,7 @@
             },
             {
               "geo": "MT",
-              "value": 8.5,
+              "value": 8.1,
               "status": null,
               "sourceStatus": null
             },
@@ -168589,10 +168161,10 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/edat_lfse_20?lang=en&sinceTimePeriod=2000&freq=A&sex=T&age=Y15-29&training=NO_FE_NO_NFE&wstatus=NEMP&unit=PC&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/edat1_esms.htm",
         "doi": "https://doi.org/10.2908/EDAT_LFSE_20",
-        "sourceUpdatedAt": "2026-10-30T23:00:00+0100",
-        "accessedAt": "2026-11-23T18:37:24.550Z",
+        "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:32.326Z",
         "snapshotPath": "data/raw/eurostat/edat_lfse_20.json",
-        "sha256": "bef91504ae27f5a723d11091d465635c53565a2a33c4614f9af56a3bcbf41579",
+        "sha256": "204c19d9b2cfe23ed1f55683ad5a9ba988c93d09fcc76eddc095fae80eb8a207",
         "bytes": 13496
       }
     },
@@ -168639,10 +168211,10 @@
       ],
       "startYear": 2004,
       "latest": {
-        "year": 2024,
-        "italy": 19.385,
-        "eu": 25.241,
-        "median": 23.229,
+        "year": 2025,
+        "italy": 21.058,
+        "eu": 26.596,
+        "median": 23.926,
         "coverage": 27,
         "euMethod": "official_aggregate",
         "status": null,
@@ -168654,455 +168226,169 @@
         "countries": [
           {
             "geo": "AT",
-            "value": 42.951,
+            "value": 43.998,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "BE",
-            "value": 14.336,
+            "value": 14.852,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "BG",
-            "value": 23.21,
+            "value": 23.258,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "HR",
-            "value": 26.477,
+            "value": 27.902,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "CY",
-            "value": 20.844,
+            "value": 21.998,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "CZ",
-            "value": 19.211,
+            "value": 18.758,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "DK",
-            "value": 46.461,
+            "value": 47.461,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "EE",
-            "value": 42.232,
+            "value": 40.578,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "FI",
-            "value": 52.124,
+            "value": 54.151,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "FR",
-            "value": 23.229,
+            "value": 23.926,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "DE",
-            "value": 22.474,
+            "value": 24.357,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "EL",
-            "value": 25.364,
+            "value": 23.671,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "HU",
-            "value": 18.264,
+            "value": 19.186,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "IE",
-            "value": 16.064,
+            "value": 17.259,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "IT",
-            "value": 19.385,
+            "value": 21.058,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "LV",
-            "value": 45.535,
+            "value": 48.243,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "LT",
-            "value": 35.408,
+            "value": 40.279,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "LU",
-            "value": 14.742,
+            "value": 20.588,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "MT",
-            "value": 17.21,
+            "value": 18.828,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "NL",
-            "value": 20.18,
+            "value": 22.865,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "PL",
-            "value": 17.77,
+            "value": 18.677,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "PT",
-            "value": 36.319,
+            "value": 36.78,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "RO",
-            "value": 25.378,
+            "value": 26.566,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "SK",
-            "value": 18.092,
+            "value": 16.934,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "SI",
-            "value": 25.001,
+            "value": 25.5,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "ES",
-            "value": 25.417,
+            "value": 27.042,
             "status": null,
             "sourceStatus": null
           },
           {
             "geo": "SE",
-            "value": 62.846,
+            "value": 67.369,
             "status": null,
             "sourceStatus": null
           }
         ]
       },
-      "newerEstimate": {
-        "year": 2025,
-        "italy": 20.5,
-        "eu": 26.2,
-        "median": 23.9,
-        "coverage": 27,
-        "euMethod": "official_aggregate",
-        "status": "p",
-        "sourceStatus": "p",
-        "euStatus": "p",
-        "euSourceStatus": "p",
-        "countryStatuses": [
-          {
-            "geo": "AT",
-            "status": "p"
-          },
-          {
-            "geo": "BE",
-            "status": "p"
-          },
-          {
-            "geo": "BG",
-            "status": "p"
-          },
-          {
-            "geo": "HR",
-            "status": "p"
-          },
-          {
-            "geo": "CY",
-            "status": "p"
-          },
-          {
-            "geo": "CZ",
-            "status": "p"
-          },
-          {
-            "geo": "DK",
-            "status": "p"
-          },
-          {
-            "geo": "EE",
-            "status": "p"
-          },
-          {
-            "geo": "FI",
-            "status": "p"
-          },
-          {
-            "geo": "FR",
-            "status": "p"
-          },
-          {
-            "geo": "DE",
-            "status": "p"
-          },
-          {
-            "geo": "EL",
-            "status": "p"
-          },
-          {
-            "geo": "HU",
-            "status": "p"
-          },
-          {
-            "geo": "IE",
-            "status": "p"
-          },
-          {
-            "geo": "IT",
-            "status": "p"
-          },
-          {
-            "geo": "LV",
-            "status": "p"
-          },
-          {
-            "geo": "LT",
-            "status": "p"
-          },
-          {
-            "geo": "LU",
-            "status": "p"
-          },
-          {
-            "geo": "MT",
-            "status": "p"
-          },
-          {
-            "geo": "NL",
-            "status": "p"
-          },
-          {
-            "geo": "PL",
-            "status": "p"
-          },
-          {
-            "geo": "PT",
-            "status": "p"
-          },
-          {
-            "geo": "RO",
-            "status": "p"
-          },
-          {
-            "geo": "SK",
-            "status": "p"
-          },
-          {
-            "geo": "SI",
-            "status": "p"
-          },
-          {
-            "geo": "ES",
-            "status": "p"
-          },
-          {
-            "geo": "SE",
-            "status": "p"
-          }
-        ],
-        "missingCountries": [],
-        "countries": [
-          {
-            "geo": "AT",
-            "value": 44.2,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "BE",
-            "value": 14.9,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "BG",
-            "value": 22.7,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "HR",
-            "value": 28.5,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "CY",
-            "value": 21.5,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "CZ",
-            "value": 19.1,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "DK",
-            "value": 48.2,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "EE",
-            "value": 42.3,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "FI",
-            "value": 53,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "FR",
-            "value": 23.9,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "DE",
-            "value": 23.9,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "EL",
-            "value": 26.9,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "HU",
-            "value": 19.6,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "IE",
-            "value": 17.2,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "IT",
-            "value": 20.5,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "LV",
-            "value": 46.3,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "LT",
-            "value": 38.5,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "LU",
-            "value": 20.2,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "MT",
-            "value": 18.8,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "NL",
-            "value": 22.7,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "PL",
-            "value": 18.7,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "PT",
-            "value": 36.7,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "RO",
-            "value": 25.6,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "SK",
-            "value": 16.3,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "SI",
-            "value": 25.4,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "ES",
-            "value": 26,
-            "status": "p",
-            "sourceStatus": "p"
-          },
-          {
-            "geo": "SE",
-            "value": 65.4,
-            "status": "p",
-            "sourceStatus": "p"
-          }
-        ]
-      },
+      "newerEstimate": null,
       "series": [
         {
           "year": 2004,
@@ -172844,288 +172130,179 @@
         },
         {
           "year": 2025,
-          "italy": 20.5,
-          "eu": 26.2,
-          "median": 23.9,
+          "italy": 21.058,
+          "eu": 26.596,
+          "median": 23.926,
           "coverage": 27,
           "euMethod": "official_aggregate",
-          "status": "p",
-          "sourceStatus": "p",
-          "euStatus": "p",
-          "euSourceStatus": "p",
-          "countryStatuses": [
-            {
-              "geo": "AT",
-              "status": "p"
-            },
-            {
-              "geo": "BE",
-              "status": "p"
-            },
-            {
-              "geo": "BG",
-              "status": "p"
-            },
-            {
-              "geo": "HR",
-              "status": "p"
-            },
-            {
-              "geo": "CY",
-              "status": "p"
-            },
-            {
-              "geo": "CZ",
-              "status": "p"
-            },
-            {
-              "geo": "DK",
-              "status": "p"
-            },
-            {
-              "geo": "EE",
-              "status": "p"
-            },
-            {
-              "geo": "FI",
-              "status": "p"
-            },
-            {
-              "geo": "FR",
-              "status": "p"
-            },
-            {
-              "geo": "DE",
-              "status": "p"
-            },
-            {
-              "geo": "EL",
-              "status": "p"
-            },
-            {
-              "geo": "HU",
-              "status": "p"
-            },
-            {
-              "geo": "IE",
-              "status": "p"
-            },
-            {
-              "geo": "IT",
-              "status": "p"
-            },
-            {
-              "geo": "LV",
-              "status": "p"
-            },
-            {
-              "geo": "LT",
-              "status": "p"
-            },
-            {
-              "geo": "LU",
-              "status": "p"
-            },
-            {
-              "geo": "MT",
-              "status": "p"
-            },
-            {
-              "geo": "NL",
-              "status": "p"
-            },
-            {
-              "geo": "PL",
-              "status": "p"
-            },
-            {
-              "geo": "PT",
-              "status": "p"
-            },
-            {
-              "geo": "RO",
-              "status": "p"
-            },
-            {
-              "geo": "SK",
-              "status": "p"
-            },
-            {
-              "geo": "SI",
-              "status": "p"
-            },
-            {
-              "geo": "ES",
-              "status": "p"
-            },
-            {
-              "geo": "SE",
-              "status": "p"
-            }
-          ],
+          "status": null,
+          "sourceStatus": null,
+          "euStatus": null,
+          "euSourceStatus": null,
+          "countryStatuses": [],
           "missingCountries": [],
           "countries": [
             {
               "geo": "AT",
-              "value": 44.2,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 43.998,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "BE",
-              "value": 14.9,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 14.852,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "BG",
-              "value": 22.7,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 23.258,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "HR",
-              "value": 28.5,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 27.902,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "CY",
-              "value": 21.5,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 21.998,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "CZ",
-              "value": 19.1,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 18.758,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "DK",
-              "value": 48.2,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 47.461,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "EE",
-              "value": 42.3,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 40.578,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "FI",
-              "value": 53,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 54.151,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "FR",
-              "value": 23.9,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 23.926,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "DE",
-              "value": 23.9,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 24.357,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "EL",
-              "value": 26.9,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 23.671,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "HU",
-              "value": 19.6,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 19.186,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "IE",
-              "value": 17.2,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 17.259,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "IT",
-              "value": 20.5,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 21.058,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "LV",
-              "value": 46.3,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 48.243,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "LT",
-              "value": 38.5,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 40.279,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "LU",
-              "value": 20.2,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 20.588,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "MT",
-              "value": 18.8,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 18.828,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "NL",
-              "value": 22.7,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 22.865,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "PL",
-              "value": 18.7,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 18.677,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "PT",
-              "value": 36.7,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 36.78,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "RO",
-              "value": 25.6,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 26.566,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "SK",
-              "value": 16.3,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 16.934,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "SI",
-              "value": 25.4,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 25.5,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "ES",
-              "value": 26,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 27.042,
+              "status": null,
+              "sourceStatus": null
             },
             {
               "geo": "SE",
-              "value": 65.4,
-              "status": "p",
-              "sourceStatus": "p"
+              "value": 67.369,
+              "status": null,
+              "sourceStatus": null
             }
           ]
         }
@@ -173137,13 +172314,13 @@
         "datasetLabel": "Renewable energy share",
         "dataBrowserUrl": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table?lang=en",
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?lang=en&sinceTimePeriod=2000&freq=A&nrg_bal=REN&unit=PC&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
-        "metadataUrl": null,
+        "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/nrg_ren_esmsip2.htm",
         "doi": "https://doi.org/10.2908/NRG_IND_REN",
-        "sourceUpdatedAt": "2026-09-15T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:24.791Z",
+        "sourceUpdatedAt": "2026-12-18T11:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:32.786Z",
         "snapshotPath": "data/raw/eurostat/nrg_ind_ren.json",
-        "sha256": "1aaa28e0eed4ac0d6f4ba2bdf57130aad5f651302a72a8a1f61729d91d91ccbb",
-        "bytes": 11644
+        "sha256": "1a1986fa48fca4937825c8abd0cfffa12499d1b29a1f3fce3c35394ff22a1fa4",
+        "bytes": 12254
       }
     },
     {
@@ -178297,7 +177474,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/cei_wm011_esmsip2.htm",
         "doi": "https://doi.org/10.2908/CEI_WM011",
         "sourceUpdatedAt": "2026-10-15T11:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:25.048Z",
+        "accessedAt": "2026-12-22T12:51:33.055Z",
         "snapshotPath": "data/raw/eurostat/cei_wm011.json",
         "sha256": "8eaceefba9e0862443ac48bd6ded74d579b308b806bd084a28edb29bc782de28",
         "bytes": 14224
@@ -178513,7 +177690,293 @@
           }
         ]
       },
-      "newerEstimate": null,
+      "newerEstimate": {
+        "year": 2025,
+        "italy": 70.5,
+        "eu": null,
+        "median": 65.6,
+        "coverage": 27,
+        "euMethod": "unavailable",
+        "status": "p",
+        "sourceStatus": "p",
+        "euStatus": null,
+        "euSourceStatus": null,
+        "countryStatuses": [
+          {
+            "geo": "AT",
+            "status": "p"
+          },
+          {
+            "geo": "BE",
+            "status": "p"
+          },
+          {
+            "geo": "BG",
+            "status": "p"
+          },
+          {
+            "geo": "HR",
+            "status": "p"
+          },
+          {
+            "geo": "CY",
+            "status": "p"
+          },
+          {
+            "geo": "CZ",
+            "status": "p"
+          },
+          {
+            "geo": "DK",
+            "status": "p"
+          },
+          {
+            "geo": "EE",
+            "status": "p"
+          },
+          {
+            "geo": "FI",
+            "status": "p"
+          },
+          {
+            "geo": "FR",
+            "status": "p"
+          },
+          {
+            "geo": "DE",
+            "status": "p"
+          },
+          {
+            "geo": "EL",
+            "status": "p"
+          },
+          {
+            "geo": "HU",
+            "status": "p"
+          },
+          {
+            "geo": "IE",
+            "status": "p"
+          },
+          {
+            "geo": "IT",
+            "status": "p"
+          },
+          {
+            "geo": "LV",
+            "status": "p"
+          },
+          {
+            "geo": "LT",
+            "status": "p"
+          },
+          {
+            "geo": "LU",
+            "status": "p"
+          },
+          {
+            "geo": "MT",
+            "status": "p"
+          },
+          {
+            "geo": "NL",
+            "status": "p"
+          },
+          {
+            "geo": "PL",
+            "status": "p"
+          },
+          {
+            "geo": "PT",
+            "status": "p"
+          },
+          {
+            "geo": "RO",
+            "status": "p"
+          },
+          {
+            "geo": "SK",
+            "status": "p"
+          },
+          {
+            "geo": "SI",
+            "status": "p"
+          },
+          {
+            "geo": "ES",
+            "status": "p"
+          },
+          {
+            "geo": "SE",
+            "status": "p"
+          }
+        ],
+        "missingCountries": [],
+        "countries": [
+          {
+            "geo": "AT",
+            "value": 84.2,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "BE",
+            "value": 67.7,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "BG",
+            "value": 41,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "HR",
+            "value": 80,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "CY",
+            "value": 157.8,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "CZ",
+            "value": 48.7,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "DK",
+            "value": 47.5,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "EE",
+            "value": 25,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "FI",
+            "value": 50.8,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "FR",
+            "value": 65.6,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "DE",
+            "value": 51.8,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "EL",
+            "value": 67.5,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "HU",
+            "value": 56.1,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "IE",
+            "value": 94.3,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "IT",
+            "value": 70.5,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "LV",
+            "value": 37.1,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "LT",
+            "value": 36.6,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "LU",
+            "value": 58.2,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "MT",
+            "value": 80.9,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "NL",
+            "value": 63.1,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "PL",
+            "value": 71.1,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "PT",
+            "value": 86.4,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "RO",
+            "value": 37,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "SK",
+            "value": 46.1,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "SI",
+            "value": 73.3,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "ES",
+            "value": 95.3,
+            "status": "p",
+            "sourceStatus": "p"
+          },
+          {
+            "geo": "SE",
+            "value": 65.6,
+            "status": "p",
+            "sourceStatus": "p"
+          }
+        ]
+      },
       "series": [
         {
           "year": 2000,
@@ -182964,6 +182427,293 @@
               "sourceStatus": null
             }
           ]
+        },
+        {
+          "year": 2025,
+          "italy": 70.5,
+          "eu": null,
+          "median": 65.6,
+          "coverage": 27,
+          "euMethod": "unavailable",
+          "status": "p",
+          "sourceStatus": "p",
+          "euStatus": null,
+          "euSourceStatus": null,
+          "countryStatuses": [
+            {
+              "geo": "AT",
+              "status": "p"
+            },
+            {
+              "geo": "BE",
+              "status": "p"
+            },
+            {
+              "geo": "BG",
+              "status": "p"
+            },
+            {
+              "geo": "HR",
+              "status": "p"
+            },
+            {
+              "geo": "CY",
+              "status": "p"
+            },
+            {
+              "geo": "CZ",
+              "status": "p"
+            },
+            {
+              "geo": "DK",
+              "status": "p"
+            },
+            {
+              "geo": "EE",
+              "status": "p"
+            },
+            {
+              "geo": "FI",
+              "status": "p"
+            },
+            {
+              "geo": "FR",
+              "status": "p"
+            },
+            {
+              "geo": "DE",
+              "status": "p"
+            },
+            {
+              "geo": "EL",
+              "status": "p"
+            },
+            {
+              "geo": "HU",
+              "status": "p"
+            },
+            {
+              "geo": "IE",
+              "status": "p"
+            },
+            {
+              "geo": "IT",
+              "status": "p"
+            },
+            {
+              "geo": "LV",
+              "status": "p"
+            },
+            {
+              "geo": "LT",
+              "status": "p"
+            },
+            {
+              "geo": "LU",
+              "status": "p"
+            },
+            {
+              "geo": "MT",
+              "status": "p"
+            },
+            {
+              "geo": "NL",
+              "status": "p"
+            },
+            {
+              "geo": "PL",
+              "status": "p"
+            },
+            {
+              "geo": "PT",
+              "status": "p"
+            },
+            {
+              "geo": "RO",
+              "status": "p"
+            },
+            {
+              "geo": "SK",
+              "status": "p"
+            },
+            {
+              "geo": "SI",
+              "status": "p"
+            },
+            {
+              "geo": "ES",
+              "status": "p"
+            },
+            {
+              "geo": "SE",
+              "status": "p"
+            }
+          ],
+          "missingCountries": [],
+          "countries": [
+            {
+              "geo": "AT",
+              "value": 84.2,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "BE",
+              "value": 67.7,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "BG",
+              "value": 41,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "HR",
+              "value": 80,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "CY",
+              "value": 157.8,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "CZ",
+              "value": 48.7,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "DK",
+              "value": 47.5,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "EE",
+              "value": 25,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "FI",
+              "value": 50.8,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "FR",
+              "value": 65.6,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "DE",
+              "value": 51.8,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "EL",
+              "value": 67.5,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "HU",
+              "value": 56.1,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "IE",
+              "value": 94.3,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "IT",
+              "value": 70.5,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "LV",
+              "value": 37.1,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "LT",
+              "value": 36.6,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "LU",
+              "value": 58.2,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "MT",
+              "value": 80.9,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "NL",
+              "value": 63.1,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "PL",
+              "value": 71.1,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "PT",
+              "value": 86.4,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "RO",
+              "value": 37,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "SK",
+              "value": 46.1,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "SI",
+              "value": 73.3,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "ES",
+              "value": 95.3,
+              "status": "p",
+              "sourceStatus": "p"
+            },
+            {
+              "geo": "SE",
+              "value": 65.6,
+              "status": "p",
+              "sourceStatus": "p"
+            }
+          ]
         }
       ],
       "source": {
@@ -182975,11 +182725,11 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_13_10?lang=en&sinceTimePeriod=2000&freq=A&src_crf=TOTX4_MEMO&unit=I90&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/sdg_13_10_esmsip2.htm",
         "doi": "https://doi.org/10.2908/SDG_13_10",
-        "sourceUpdatedAt": "2026-04-22T23:00:00+0200",
-        "accessedAt": "2026-11-23T18:37:25.291Z",
+        "sourceUpdatedAt": "2026-12-09T23:00:00+0100",
+        "accessedAt": "2026-12-22T12:51:33.188Z",
         "snapshotPath": "data/raw/eurostat/sdg_13_10.json",
-        "sha256": "77d9b554b057c0535b6fc4417a107f138a7fd5ed42deaa0526577ad1ad930ec3",
-        "bytes": 12834
+        "sha256": "00a41af1ef95323273719e94a3eeaa151ca51802e160bad02ffc7dafa03a2e63",
+        "bytes": 13473
       }
     }
   ]
