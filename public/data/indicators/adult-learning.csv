@@ -18,7 +18,7 @@ year,italy,eu_official,median,countries_in_median,eu_method,italy_status,eu_stat
 2018,8.1,10.7,8.5,27,official_aggregate,b,,HU:b|IT:b|PL:b|SE:b,,percent,trng_lfse_01
 2019,8.1,10.8,8.2,27,official_aggregate,,,BG:b|PL:b,,percent,trng_lfse_01
 2020,7.1,9.1,7.7,27,official_aggregate,,,DE:b,,percent,trng_lfse_01
-2021,9.9,10.9,10.2,27,official_aggregate,b,b,AT:b|BE:b|BG:b|HR:b|CY:b|CZ:b|DK:b|EE:b|FI:b|FR:b|DE:b|EL:b|HU:b|IE:b|IT:b|LV:b|LT:b|LU:b|MT:b|NL:b|PL:b|PT:b|RO:b|SK:b|SI:b|ES:b|SE:b,,percent,trng_lfse_01
+2021,9.9,10.8,10.2,27,official_aggregate,b,b,AT:b|BE:b|BG:b|HR:b|CY:b|CZ:b|DK:b|EE:b|FI:b|FR:b|DE:b|EL:b|HU:b|IE:b|IT:b|LV:b|LT:b|LU:b|MT:b|NL:b|PL:b|PT:b|RO:b|SK:b|SI:b|ES:b|SE:b,,percent,trng_lfse_01
 2022,9.6,11.9,11.8,27,official_aggregate,,,LU:u|SK:b,,percent,trng_lfse_01
 2023,11.6,12.8,11.6,27,official_aggregate,,,SI:b,,percent,trng_lfse_01
 2024,10.4,13.5,14.7,27,official_aggregate,,,BE:b|BG:b|FR:b|DE:b|EL:b|IE:b,,percent,trng_lfse_01
