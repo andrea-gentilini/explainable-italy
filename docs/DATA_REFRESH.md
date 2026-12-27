@@ -2,7 +2,7 @@
 
 Explainable Italy publishes a checked copy of its official sources. The website reads the committed snapshots, so a source revision reaches the site only after a reviewed data update is merged.
 
-The [Propose a data refresh workflow](../.github/workflows/refresh-data.yml) checks the sources every **Tuesday at 05:23 UTC**. In Rome and Madrid this is 07:23 during summer time and 06:23 during winter time. It can also be started manually from [GitHub Actions](https://github.com/andrea-gentilini/explainable-italy/actions/workflows/refresh-data.yml), using **Run workflow** on `main`.
+The [Propose a data refresh workflow](../.github/workflows/refresh-data.yml) checks the sources on the **1st and 15th of each month at 05:23 UTC** (roughly every two weeks). In Rome and Madrid this is 07:23 during summer time and 06:23 during winter time. It can also be started manually from [GitHub Actions](https://github.com/andrea-gentilini/explainable-italy/actions/workflows/refresh-data.yml), using **Run workflow** on `main`.
 
 ## What a check does
 
@@ -14,7 +14,7 @@ The [Propose a data refresh workflow](../.github/workflows/refresh-data.yml) che
 
 A change to the download time or build time alone does not create a data proposal. The comparison ignores only `accessedAt` and `generatedAt`. Official source update dates, source selections and raw snapshot checksums remain significant, even when the displayed numbers are unchanged.
 
-The candidate and its JSON and Markdown reports are retained as the `verified-data-refresh` Actions artifact for **14 days**. A completed run also shows the report in its summary.
+The candidate and its JSON and Markdown reports are retained as the `verified-data-refresh` Actions artifact for **21 days**. A completed run also shows the report in its summary.
 
 ## Review and publication
 

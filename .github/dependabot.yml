@@ -4,19 +4,35 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    cooldown:
+      default-days: 7
     groups:
       web-dependencies:
+        applies-to: version-updates
         patterns:
           - "*"
         update-types:
           - minor
           - patch
+      security-updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
+    ignore:
+      # eslint-config-next currently constrains peerDependencies.typescript to <6.1.0
+      - dependency-name: typescript
+        update-types:
+          - version-update:semver-major
     open-pull-requests-limit: 5
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    cooldown:
+      default-days: 7
     groups:
       workflow-actions:
+        applies-to: version-updates
         patterns:
           - "*"
+    open-pull-requests-limit: 3

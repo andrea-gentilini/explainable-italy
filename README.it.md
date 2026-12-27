@@ -76,6 +76,6 @@ Puoi contribuire in italiano o in inglese:
 Per evitare di duplicare comandi CLI, requisiti di versione, variabili d’ambiente e procedure di automazione che rischierebbero di divergere nel tempo, la documentazione tecnica di sviluppo e manutenzione è mantenuta in un’unica versione in inglese:
 
 - **Avvio locale, comandi di verifica, architettura e build:** consulta [`README.md` — For technical contributors](README.md#for-technical-contributors--local-development-architecture-and-maintenance).
-- **Funzionamento degli aggiornamenti automatici settimanali dei dati e revisione delle pull request:** consulta [`docs/DATA_REFRESH.md`](docs/DATA_REFRESH.md).
+- **Funzionamento degli aggiornamenti automatici quindicinali dei dati e revisione delle pull request:** consulta [`docs/DATA_REFRESH.md`](docs/DATA_REFRESH.md).
 
 Creato da [Andrea Gentilini](https://github.com/andrea-gentilini).

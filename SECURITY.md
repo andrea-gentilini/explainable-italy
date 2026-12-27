@@ -18,11 +18,9 @@ Il progetto è un sito statico: non usa cookie di profilazione, pubblicità o tr
 
 ### Verifica delle dipendenze
 
-Next.js ed `eslint-config-next` sono fissati alla versione `16.4.6`, che include le [correzioni di sicurezza della 16.4.5](https://github.com/vercel/next.js/releases/tag/v16.4.5). Il sito distribuisce file statici su GitHub Pages. Il workflow verifica le dipendenze di produzione (gravità alta o superiore) e quelle di sviluppo (gravità moderata o superiore) a ogni verifica.
+Next.js ed `eslint-config-next` sono fissati alla versione `16.5.3` ed `eslint` alla versione `10.17.0`. Il sito distribuisce file statici su GitHub Pages. Il workflow verifica le dipendenze di produzione (gravità alta o superiore) e quelle di sviluppo (gravità moderata o superiore) a ogni verifica.
 
-Per gli strumenti di sviluppo che richiedono `minimatch` 10, pnpm usa il ramo 11 a partire dalla versione `11.0.9`. Il lockfile registra la versione installata e consente di riprodurre le verifiche. La versione `11.0.9` include le correzioni di [GHSA-cf2h-pxjq-68xw](https://github.com/advisories/GHSA-cf2h-pxjq-68xw) e [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4).
-
-Gli strumenti di sviluppo usano `cross-spawn` `7.1.0`, che include la correzione per [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) su Windows.
+Il lockfile risolve senza override personalizzati `cross-spawn` `7.1.2` (correzioni per [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) e [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f)), `semver` `6.3.2` e `7.8.6` (correzione per [GHSA-rfgr-cjwv-66j6](https://github.com/advisories/GHSA-rfgr-cjwv-66j6)) e `minimatch` `11.0.27` (correzioni per [GHSA-cf2h-pxjq-68xw](https://github.com/advisories/GHSA-cf2h-pxjq-68xw), [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4) e [GHSA-3924-r96c-gp9w](https://github.com/advisories/GHSA-3924-r96c-gp9w)), con zero vulnerabilità note nell’audit completo.
 
 ---
 
@@ -40,8 +38,6 @@ The project exports a static site: it uses no profiling cookies, advertising or 
 
 ### Dependency audit
 
-Next.js and `eslint-config-next` are pinned to `16.4.6`, which includes the [16.4.5 security fixes](https://github.com/vercel/next.js/releases/tag/v16.4.5). The site serves static files on GitHub Pages. Each CI verification audits production dependencies at high severity and above, and development dependencies at moderate severity and above.
+Next.js and `eslint-config-next` are pinned to `16.5.3` and `eslint` to `10.17.0`. The site serves static files on GitHub Pages. Each CI verification audits production dependencies at high severity and above, and development dependencies at moderate severity and above.
 
-For development tooling that requests `minimatch` 10, pnpm uses the 11.x series starting at `11.0.9`. The lockfile records the installed version for reproducible checks. Version `11.0.9` includes the fixes for [GHSA-cf2h-pxjq-68xw](https://github.com/advisories/GHSA-cf2h-pxjq-68xw) and [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4).
-
-Development tooling resolves `cross-spawn` `7.1.0`, which includes the Windows fix for [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m).
+The lockfile resolves without custom overrides `cross-spawn` `7.1.2` (fixes for [GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) and [GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f)), `semver` `6.3.2` and `7.8.6` (fix for [GHSA-rfgr-cjwv-66j6](https://github.com/advisories/GHSA-rfgr-cjwv-66j6)) and `minimatch` `11.0.27` (fixes for [GHSA-cf2h-pxjq-68xw](https://github.com/advisories/GHSA-cf2h-pxjq-68xw), [GHSA-c859-jr93-m5j4](https://github.com/advisories/GHSA-c859-jr93-m5j4) and [GHSA-3924-r96c-gp9w](https://github.com/advisories/GHSA-3924-r96c-gp9w)), reporting zero known vulnerabilities across the full dependency audit.

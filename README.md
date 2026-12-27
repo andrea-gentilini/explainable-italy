@@ -119,7 +119,7 @@ NEXT_PUBLIC_BASE_PATH=/explainable-italy pnpm build
 See [`.env.example`](.env.example) for optional public build variables. Set `NEXT_PUBLIC_CLOUDFLARE_ANALYTICS_TOKEN` in GitHub Actions repository variables (or your local environment) only when you want the exported HTML to include the Cloudflare Web Analytics beacon; never commit a real token to the repository.
 
 - **Continuous integration and deployment:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on pull requests and `main`. Deployment to GitHub Pages runs from `main` only after `pnpm check` and `pnpm audit --prod --audit-level=high` pass.
-- **Automated weekly data refresh:** [`.github/workflows/refresh-data.yml`](.github/workflows/refresh-data.yml) checks official sources every **Tuesday at 05:23 UTC** (or via manual dispatch), runs the full validation and security suite, and opens or updates a draft pull request only when source data or metadata actually change. Every run records its audit status in [`.github/data-refresh-status.json`](.github/data-refresh-status.json). See [`docs/DATA_REFRESH.md`](docs/DATA_REFRESH.md) for the full operational guide.
+- **Automated biweekly data refresh:** [`.github/workflows/refresh-data.yml`](.github/workflows/refresh-data.yml) checks official sources on the **1st and 15th of each month at 05:23 UTC** (or via manual dispatch), runs the full validation and security suite, and opens or updates a draft pull request only when source data or metadata actually change. Every run records its audit status in [`.github/data-refresh-status.json`](.github/data-refresh-status.json). See [`docs/DATA_REFRESH.md`](docs/DATA_REFRESH.md) for the full operational guide.
 
 ### Documentation and language policy
 
