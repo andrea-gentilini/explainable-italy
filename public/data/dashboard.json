@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:51:28.776Z",
+  "generatedAt": "2027-01-01T13:46:06.381Z",
   "methodologyVersion": "1.3.0",
   "comparison": {
     "it": "Quando disponibile, il valore UE è l’aggregato ufficiale Eurostat. Se non esiste un aggregato con lo stesso perimetro, non ne costruiamo uno. La mediana è calcolata ordinando i valori dei Paesi disponibili e prendendo quello centrale; con un numero pari di Paesi è la media dei due valori centrali. Vicino al confronto sono indicati copertura, valori mancanti e contrassegni di qualità.",
@@ -5042,9 +5042,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -10012,9 +10012,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -14986,9 +14986,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -19960,9 +19960,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -24934,9 +24934,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -29908,9 +29908,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -34882,9 +34882,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -39856,9 +39856,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -44830,9 +44830,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -49804,9 +49804,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -54717,9 +54717,9 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_exp_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_EXP",
         "sourceUpdatedAt": "2026-10-21T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:29.519Z",
+        "accessedAt": "2027-01-01T13:46:07.646Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_exp.json",
-        "sha256": "0016e926b05c83801029ac6133782c776b30a695ec297299848f56b76492e107",
+        "sha256": "790cc8e410bee8a5a47d422e46895884db0e089e3386618d7827472c3f6a5ada",
         "bytes": 92323
       }
     },
@@ -59598,7 +59598,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:30.073Z",
+        "accessedAt": "2027-01-01T13:46:08.180Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -64467,7 +64467,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:30.073Z",
+        "accessedAt": "2027-01-01T13:46:08.180Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -69331,7 +69331,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:30.073Z",
+        "accessedAt": "2027-01-01T13:46:08.180Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -74207,7 +74207,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:30.073Z",
+        "accessedAt": "2027-01-01T13:46:08.180Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -79083,7 +79083,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:30.073Z",
+        "accessedAt": "2027-01-01T13:46:08.180Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -83959,7 +83959,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10a_main_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10A_MAIN",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:30.073Z",
+        "accessedAt": "2027-01-01T13:46:08.180Z",
         "snapshotPath": "data/raw/eurostat/gov_10a_main.json",
         "sha256": "28fc4aecbf5386f421e5ad9082616b461b87150c8aaf6071417d3688c835defc",
         "bytes": 54340
@@ -88807,7 +88807,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/gov_10dd_esms.htm",
         "doi": "https://doi.org/10.2908/GOV_10DD_EDPT1",
         "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:30.223Z",
+        "accessedAt": "2027-01-01T13:46:08.332Z",
         "snapshotPath": "data/raw/eurostat/gov_10dd_edpt1.json",
         "sha256": "c0622fd688b49b14faa40a55affaff2f088949471e7cb3f2db67a318e05c8fb4",
         "bytes": 11994
@@ -93808,7 +93808,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_pop_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_PJANIND",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:30.356Z",
+        "accessedAt": "2027-01-01T13:46:08.465Z",
         "snapshotPath": "data/raw/eurostat/demo_pjanind.json",
         "sha256": "c204d44b03a2cb72bdf1f3f8436bcfa38130c024997e5ca48c376096c391e645",
         "bytes": 30941
@@ -98818,7 +98818,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_pop_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_PJANIND",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:30.356Z",
+        "accessedAt": "2027-01-01T13:46:08.465Z",
         "snapshotPath": "data/raw/eurostat/demo_pjanind.json",
         "sha256": "c204d44b03a2cb72bdf1f3f8436bcfa38130c024997e5ca48c376096c391e645",
         "bytes": 30941
@@ -103828,7 +103828,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_pop_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_PJANIND",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:30.356Z",
+        "accessedAt": "2027-01-01T13:46:08.465Z",
         "snapshotPath": "data/raw/eurostat/demo_pjanind.json",
         "sha256": "c204d44b03a2cb72bdf1f3f8436bcfa38130c024997e5ca48c376096c391e645",
         "bytes": 30941
@@ -108650,7 +108650,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_fer_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_FIND",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:30.492Z",
+        "accessedAt": "2027-01-01T13:46:08.597Z",
         "snapshotPath": "data/raw/eurostat/demo_find.json",
         "sha256": "84af72a8062c1b912c856d8053e0e88df940ff17c8918ee25bcd8ed824da864b",
         "bytes": 12247
@@ -113599,7 +113599,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/demo_mor_esms.htm",
         "doi": "https://doi.org/10.2908/DEMO_MLEXPEC",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:30.618Z",
+        "accessedAt": "2027-01-01T13:46:08.749Z",
         "snapshotPath": "data/raw/eurostat/demo_mlexpec.json",
         "sha256": "80ab654b4c90bce8537068546c614ee872b89b452a31643766d90eb12b9702dc",
         "bytes": 12460
@@ -116983,7 +116983,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/lfsi_esms.htm",
         "doi": "https://doi.org/10.2908/LFSI_EMP_A",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:30.739Z",
+        "accessedAt": "2027-01-01T13:46:08.875Z",
         "snapshotPath": "data/raw/eurostat/lfsi_emp_a.json",
         "sha256": "a49bd575df6e61ed5d9cf10cb781ed669fbf8dcc2784af97d3484f283d67fc48",
         "bytes": 10249
@@ -120367,7 +120367,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/lfsi_esms.htm",
         "doi": "https://doi.org/10.2908/UNE_RT_A",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:30.869Z",
+        "accessedAt": "2027-01-01T13:46:09.004Z",
         "snapshotPath": "data/raw/eurostat/une_rt_a.json",
         "sha256": "5059951492eca989b93168c036e788c232f9dbd8942f32ca1446dedcc04cbe43",
         "bytes": 15548
@@ -123751,7 +123751,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/lfsi_esms.htm",
         "doi": "https://doi.org/10.2908/UNE_RT_A",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:30.869Z",
+        "accessedAt": "2027-01-01T13:46:09.004Z",
         "snapshotPath": "data/raw/eurostat/une_rt_a.json",
         "sha256": "5059951492eca989b93168c036e788c232f9dbd8942f32ca1446dedcc04cbe43",
         "bytes": 15548
@@ -123784,7 +123784,7 @@
         "year": 2025,
         "italy": 96,
         "eu": 100,
-        "median": 92.3,
+        "median": 93.2,
         "coverage": 27,
         "euMethod": "official_aggregate",
         "status": null,
@@ -123995,7 +123995,7 @@
           },
           {
             "geo": "ES",
-            "value": 91.4,
+            "value": 93.2,
             "status": "p",
             "sourceStatus": "p"
           },
@@ -128439,7 +128439,7 @@
             },
             {
               "geo": "ES",
-              "value": 90.3,
+              "value": 90.8,
               "status": null,
               "sourceStatus": null
             },
@@ -128455,7 +128455,7 @@
           "year": 2024,
           "italy": 97.6,
           "eu": 100,
-          "median": 90.8,
+          "median": 91.9,
           "coverage": 27,
           "euMethod": "official_aggregate",
           "status": null,
@@ -128646,7 +128646,7 @@
             },
             {
               "geo": "ES",
-              "value": 90.8,
+              "value": 91.9,
               "status": "p",
               "sourceStatus": "p"
             },
@@ -128662,7 +128662,7 @@
           "year": 2025,
           "italy": 96,
           "eu": 100,
-          "median": 92.3,
+          "median": 93.2,
           "coverage": 27,
           "euMethod": "official_aggregate",
           "status": null,
@@ -128873,7 +128873,7 @@
             },
             {
               "geo": "ES",
-              "value": 91.4,
+              "value": 93.2,
               "status": "p",
               "sourceStatus": "p"
             },
@@ -128895,10 +128895,10 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&sinceTimePeriod=2000&freq=A&unit=PC_EU27_2020_HAB_MPPS_CP&na_item=B1GQ&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_gdp_esms.htm",
         "doi": "https://doi.org/10.2908/NAMA_10_PC",
-        "sourceUpdatedAt": "2026-12-18T11:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:31.298Z",
+        "sourceUpdatedAt": "2026-12-23T11:00:00+0100",
+        "accessedAt": "2027-01-01T13:46:09.875Z",
         "snapshotPath": "data/raw/eurostat/nama_10_pc.json",
-        "sha256": "8d32581a375d091dbbf7aaeedf55e4e942b87df9aa890d66d5f61347440b798f",
+        "sha256": "9f5d7ad242c8198348ffcfd653d612f39d3c27f50989e8386e3ebd7a3422cef4",
         "bytes": 21272
       }
     },
@@ -133932,10 +133932,10 @@
         "apiUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?lang=en&sinceTimePeriod=2000&freq=A&unit=CLV_PCH_PRE_HAB&na_item=B1GQ&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&geo=EU27_2020",
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/nama_10_gdp_esms.htm",
         "doi": "https://doi.org/10.2908/NAMA_10_PC",
-        "sourceUpdatedAt": "2026-12-18T11:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:31.298Z",
+        "sourceUpdatedAt": "2026-12-23T11:00:00+0100",
+        "accessedAt": "2027-01-01T13:46:09.875Z",
         "snapshotPath": "data/raw/eurostat/nama_10_pc.json",
-        "sha256": "8d32581a375d091dbbf7aaeedf55e4e942b87df9aa890d66d5f61347440b798f",
+        "sha256": "9f5d7ad242c8198348ffcfd653d612f39d3c27f50989e8386e3ebd7a3422cef4",
         "bytes": 21272
       }
     },
@@ -136289,7 +136289,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm",
         "doi": "https://doi.org/10.2908/TEC00118",
         "sourceUpdatedAt": "2026-09-17T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:31.431Z",
+        "accessedAt": "2027-01-01T13:46:10.016Z",
         "snapshotPath": "data/raw/eurostat/tec00118.json",
         "sha256": "08925d78799c3a09a13d22ffe5820f7ad78c101b75dc332adf06e6e66c27d7d9",
         "bytes": 8592
@@ -138585,7 +138585,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/ilc_sieusilc.htm",
         "doi": "https://doi.org/10.2908/ILC_PEPS01N",
         "sourceUpdatedAt": "2026-12-08T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:31.560Z",
+        "accessedAt": "2027-01-01T13:46:10.137Z",
         "snapshotPath": "data/raw/eurostat/ilc_peps01n.json",
         "sha256": "f7fab3508a578ffe7f107568a35a760bb1afa7005431e3d51aa9acd5931f5b07",
         "bytes": 7662
@@ -143552,7 +143552,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/spr_esms.htm",
         "doi": "https://doi.org/10.2908/SPR_EXP_PENS",
         "sourceUpdatedAt": "2026-12-15T11:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:31.696Z",
+        "accessedAt": "2027-01-01T13:46:10.279Z",
         "snapshotPath": "data/raw/eurostat/spr_exp_pens.json",
         "sha256": "a5f6eb7d923724fce5cd496ffe12caed595682571d997e5693a2de1b224cdf5a",
         "bytes": 13742
@@ -147397,7 +147397,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/hlth_hlye_esms.htm",
         "doi": "https://doi.org/10.2908/HLTH_HLYE",
         "sourceUpdatedAt": "2026-07-17T23:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:31.827Z",
+        "accessedAt": "2027-01-01T13:46:10.422Z",
         "snapshotPath": "data/raw/eurostat/hlth_hlye.json",
         "sha256": "dc6024d54810183eb2a29a08deff479a3c0aeb6dc9470afbb55e59ef15071126",
         "bytes": 10842
@@ -152739,7 +152739,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/edat1_esms.htm",
         "doi": "https://doi.org/10.2908/EDAT_LFSE_03",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:31.952Z",
+        "accessedAt": "2027-01-01T13:46:10.553Z",
         "snapshotPath": "data/raw/eurostat/edat_lfse_03.json",
         "sha256": "7ee3483d62e95da304ac4f200fd2bcc4d7d4684735490563e16b6b4f64fb865a",
         "bytes": 13302
@@ -158016,7 +158016,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/edat1_esms.htm",
         "doi": "https://doi.org/10.2908/EDAT_LFSE_14",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:32.078Z",
+        "accessedAt": "2027-01-01T13:46:10.690Z",
         "snapshotPath": "data/raw/eurostat/edat_lfse_14.json",
         "sha256": "396c6ebd1a2566c2afee6f1d7a0575cf3e5be9f260999b3f2ee2cf8d5f2c324c",
         "bytes": 13616
@@ -163057,7 +163057,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/trng_lfs_4w_esms.htm",
         "doi": "https://doi.org/10.2908/TRNG_LFSE_01",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:32.203Z",
+        "accessedAt": "2027-01-01T13:46:10.814Z",
         "snapshotPath": "data/raw/eurostat/trng_lfse_01.json",
         "sha256": "121bdc03a558630157ce7913a11debad2d94c161a7d7b40800919fc4e2286651",
         "bytes": 12661
@@ -168162,7 +168162,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/edat1_esms.htm",
         "doi": "https://doi.org/10.2908/EDAT_LFSE_20",
         "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:32.326Z",
+        "accessedAt": "2027-01-01T13:46:10.939Z",
         "snapshotPath": "data/raw/eurostat/edat_lfse_20.json",
         "sha256": "204c19d9b2cfe23ed1f55683ad5a9ba988c93d09fcc76eddc095fae80eb8a207",
         "bytes": 13496
@@ -172317,7 +172317,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/nrg_ren_esmsip2.htm",
         "doi": "https://doi.org/10.2908/NRG_IND_REN",
         "sourceUpdatedAt": "2026-12-18T11:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:32.786Z",
+        "accessedAt": "2027-01-01T13:46:11.071Z",
         "snapshotPath": "data/raw/eurostat/nrg_ind_ren.json",
         "sha256": "1a1986fa48fca4937825c8abd0cfffa12499d1b29a1f3fce3c35394ff22a1fa4",
         "bytes": 12254
@@ -177474,7 +177474,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/cei_wm011_esmsip2.htm",
         "doi": "https://doi.org/10.2908/CEI_WM011",
         "sourceUpdatedAt": "2026-10-15T11:00:00+0200",
-        "accessedAt": "2026-12-22T12:51:33.055Z",
+        "accessedAt": "2027-01-01T13:46:11.204Z",
         "snapshotPath": "data/raw/eurostat/cei_wm011.json",
         "sha256": "8eaceefba9e0862443ac48bd6ded74d579b308b806bd084a28edb29bc782de28",
         "bytes": 14224
@@ -182726,7 +182726,7 @@
         "metadataUrl": "https://ec.europa.eu/eurostat/cache/metadata/en/sdg_13_10_esmsip2.htm",
         "doi": "https://doi.org/10.2908/SDG_13_10",
         "sourceUpdatedAt": "2026-12-09T23:00:00+0100",
-        "accessedAt": "2026-12-22T12:51:33.188Z",
+        "accessedAt": "2027-01-01T13:46:11.331Z",
         "snapshotPath": "data/raw/eurostat/sdg_13_10.json",
         "sha256": "00a41af1ef95323273719e94a3eeaa151ca51802e160bad02ffc7dafa03a2e63",
         "bytes": 13473
