@@ -658,8 +658,8 @@ gdp-per-capita-pps,economy,2020,92.7,100,89,27,official_aggregate,b,b,AT:b|BE:b|
 gdp-per-capita-pps,economy,2021,95.2,100,91.2,27,official_aggregate,,,SK:b,,eu_index,nama_10_pc
 gdp-per-capita-pps,economy,2022,97.7,100,89.6,27,official_aggregate,,,PL:b,,eu_index,nama_10_pc
 gdp-per-capita-pps,economy,2023,97.9,100,91.3,27,official_aggregate,,,DE:p|EL:p,,eu_index,nama_10_pc
-gdp-per-capita-pps,economy,2024,97.6,100,90.8,27,official_aggregate,,,CY:p|FR:p|DE:p|EL:p|LU:p|NL:p|ES:p,,eu_index,nama_10_pc
-gdp-per-capita-pps,economy,2025,96,100,92.3,27,official_aggregate,,,BE:p|HR:p|CY:p|FR:p|DE:p|EL:p|HU:p|LU:p|NL:p|PT:p|RO:p|ES:p,,eu_index,nama_10_pc
+gdp-per-capita-pps,economy,2024,97.6,100,91.9,27,official_aggregate,,,CY:p|FR:p|DE:p|EL:p|LU:p|NL:p|ES:p,,eu_index,nama_10_pc
+gdp-per-capita-pps,economy,2025,96,100,93.2,27,official_aggregate,,,BE:p|HR:p|CY:p|FR:p|DE:p|EL:p|HU:p|LU:p|NL:p|PT:p|RO:p|ES:p,,eu_index,nama_10_pc
 real-gdp-growth-per-capita,economy,2000,3.8,3.7,4.05,26,official_aggregate,,,,MT,percent_change,nama_10_pc
 real-gdp-growth-per-capita,economy,2001,1.9,2,2.7,27,official_aggregate,,,HR:b|SK:b,,percent_change,nama_10_pc
 real-gdp-growth-per-capita,economy,2002,0.1,0.9,2,27,official_aggregate,,,,,percent_change,nama_10_pc
